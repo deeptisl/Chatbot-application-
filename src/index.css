@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap');
+
+:root {
+  /* Premium Dark glassmorphism theme palette */
+  --page-bg-1: #0a0b14;
+  --page-bg-2: #141028;
+  --page-bg-3: #1a1b3a;
+  
+  --glass-bg: rgba(26, 28, 45, 0.45);
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+
+  --chat-bg: transparent;
+  
+  --card-bg: rgba(30, 32, 53, 0.6);
+  --card-border: rgba(255, 255, 255, 0.1);
+
+  --input-bg: rgba(20, 22, 35, 0.7);
+  --input-border: rgba(255, 255, 255, 0.15);
+
+  --accent-color: #a78bfa;
+  --accent-hover: #c4b5fd;
+  
+  --gradient-glow: linear-gradient(135deg, #FF6B6B, #845EC2, #D65DB1, #FF9671);
+
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+
+  --scrollbar-thumb: rgba(255, 255, 255, 0.2);
+
+  font-family: 'Outfit', 'Inter', system-ui, -apple-system, sans-serif;
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--page-bg-1);
+  background-image: 
+    radial-gradient(at 0% 0%, var(--page-bg-2) 0px, transparent 50%),
+    radial-gradient(at 100% 0%, var(--page-bg-3) 0px, transparent 50%),
+    radial-gradient(at 100% 100%, var(--page-bg-2) 0px, transparent 50%),
+    radial-gradient(at 0% 100%, var(--page-bg-3) 0px, transparent 50%);
+  background-attachment: fixed;
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Base custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
